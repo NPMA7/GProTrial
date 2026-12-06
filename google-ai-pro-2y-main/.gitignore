@@ -1,0 +1,20 @@
+# Python
+.venv/
+.venv16/
+__pycache__/
+*.pyc
+
+# Frida agent
+agent/node_modules/
+# Commit the prebuilt bundle so environments without node/npm can run it
+# agent/agent.iife.js
+
+# adb
+tools/
+
+# Run outputs
+ultra0-report/
+
+# Proofreading tool (yomiyasu) outputs
+.yomiyasu/
+*.final.md
